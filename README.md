@@ -1,5 +1,3 @@
-<img width="1905" height="946" alt="image" src="https://github.com/user-attachments/assets/801fca43-ebfa-4d55-ae65-d6d6c939bc04" /># 🐾 CATcha
-
 > 고양이가 되어 강아지들의 감시를 피해 보물을 수집하는
 > 3D 협동 생존 어드벤처 게임
 
